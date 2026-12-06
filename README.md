@@ -1,8 +1,8 @@
-# employee-directory
+Employee Directory
 
-Employee Directory – Node.js DevOps Project
+===
 
-# Employee Directory
+\# Employee Directory - Full Stack Application
 
 
 
