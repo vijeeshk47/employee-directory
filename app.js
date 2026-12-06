@@ -78,6 +78,14 @@ app.post("/employees", (req, res) => {
     });
 });
 
+// GET API - Health check
+app.get("/health", (req, res) => {
+    res.status(200).json({
+        status: "OK",
+        message: "Employee Directory application is healthy",
+        timestamp: new Date().toISOString()
+    });
+});
 // Start the server
 app.listen(PORT, HOST, () => {
     console.log(`Employee Directory running at http://${HOST}:${PORT}`);
